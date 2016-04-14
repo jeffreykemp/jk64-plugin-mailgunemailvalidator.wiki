@@ -4,7 +4,7 @@ Welcome to the jk64-plugin-mailgunemailvalidator wiki!
 * [Plugin Events](https://github.com/jeffreykemp/jk64-plugin-mailgunemailvalidator/wiki/Plugin-Events-Reference)
 * [CSS Classes](https://github.com/jeffreykemp/jk64-plugin-mailgunemailvalidator/wiki/CSS-Classes)
 
-## Tips
+## Tips & Best Practices
 
 ### Multiple email items on a page
 
