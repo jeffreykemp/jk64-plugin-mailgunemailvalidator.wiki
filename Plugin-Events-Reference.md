@@ -1,4 +1,4 @@
-* **validationInProgress*
+* **validationInProgress**
 
     Fires when the validator is running (awaiting a response from Mailgun). No attributes.
 
