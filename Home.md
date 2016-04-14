@@ -1,7 +1,7 @@
 Welcome to the jk64-plugin-mailgunemailvalidator wiki!
 
-* [Plugin Attributes]
-* [Plugin Events]
+* [Plugin Attributes](https://github.com/jeffreykemp/jk64-plugin-mailgunemailvalidator/wiki/Plugin-Attributes-Reference)
+* [Plugin Events](https://github.com/jeffreykemp/jk64-plugin-mailgunemailvalidator/wiki/Plugin-Events-Reference)
 
 # Tips
 
