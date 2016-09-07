@@ -13,6 +13,6 @@
 
 * **validationError**
 
-   Fires when the validator returns an error. The error might be due to the email not being in the right format (e.g. missing an @ symbole) or a system error (e.g. a timeout awaiting response from the server).
+   Fires when the validator returns an error. The error might be due to the email not being in the right format (e.g. missing an `@`) or a system error (e.g. a timeout awaiting response from the server).
 
    `this.data.errorMessage` - the error message from the validator
